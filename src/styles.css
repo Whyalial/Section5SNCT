@@ -1,0 +1,251 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e6f7ff; 
+    color: #333;
+}
+
+header {
+    background-color: #004d99;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+}
+
+header h2 {
+    margin: 5px 0 0;
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+h3 {
+    color: #0099cc; 
+    margin-top: 25px;
+}
+
+.contribuicao-container {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group-inline {
+    display: flex;
+    gap: 20px;
+}
+.form-group-inline .form-group {
+    flex: 1;
+}
+
+.contato-form input, .contato-form textarea, .contato-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+
+.quiz-botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    justify-content: center; 
+}
+
+.quiz-botoes button {
+    flex-grow: 1;
+    max-width: 250px;
+    margin-top: 0; 
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1e7e34;
+}
+
+.reset-button {
+    background-color: #dc3545; 
+}
+.reset-button:hover {
+    background-color: #c82333;
+}
+
+.feedback-sucesso {
+    color: #1e7e34;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.quiz-container {
+    margin-top: 40px;
+    border: 2px solid #007bff;
+    padding: 30px;
+    border-radius: 8px;
+    background-color: #f8ffff;
+}
+
+.pergunta {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f2faff;
+    border-left: 5px solid #0099cc;
+    border-radius: 4px;
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+    padding: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+label:hover {
+    background-color: #e9f5ff;
+}
+
+
+.patentes-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+}
+
+.patentes-tabela th, .patentes-tabela td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.patentes-tabela th {
+    background-color: #007bff;
+    color: white;
+}
+
+
+.patente-tabela-Semente { background-color: #80dbf7; }
+.patente-tabela-Riacho { background-color: #5bb3df; }
+.patente-tabela-Nascente { background-color: #2e91be; }
+.patente-tabela-Oceano { background-color: #7171fd; }
+
+
+
+#resultadoQuiz {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.3em;
+    color: white;
+    transition: background-color 0.5s;
+}
+
+
+.patente-resultado.Semente { background-color: #b80101; }
+.patente-resultado.Riacho { background-color: #0099cc; }
+.patente-resultado.Nascente { background-color: #38761d; }
+.patente-resultado.Oceano { background-color: #000080; }
+
+
+.resposta-correta {
+    background-color: #d4edda !important;
+    border: 1px solid #c3e6cb;
+    font-weight: bold;
+}
+
+.resposta-errada {
+    background-color: #f8d7da !important;
+    border: 1px solid #f5c6cb;
+}
+
+.mural-container {
+    margin-top: 40px;
+}
+.mural-dicas {
+    height: 150px; 
+    overflow-y: scroll;
+    border: 2px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.dica-item {
+    padding: 8px;
+    border-bottom: 1px dashed #eee;
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+.dica-item strong {
+    color: #004d99;
+}
+
+.mural-info {
+    font-size: 0.8em;
+    color: #666;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #004d99;
+    color: white;
+    margin-top: 20px;
+    font-size: 0.9em;
+}

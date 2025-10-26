@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oceano no Sertão: Portal da Cultura Hídrica</title>
+    <link rel="stylesheet" href="./src/styles.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Oceano no Sertão: O Portal da Cultura Hídrica</h1>
+        <h2>Da Costa à Caatinga: Informar, Conectar, Agir!</h2>
+    </header>
+
+    <div class="container">
+        
+        <section id="sua-voz">
+            <h2>Sua Voz: Conecte-se e Contribua</h2>
+            <p>Seja parte da solução! Teste seus conhecimentos e ajude a construir nosso Mural de Dicas.</p>
+            
+            <div class="quiz-container">
+                <h3>Quiz da Cultura Hídrica: Desafie seu Saber!</h3>
+                
+                <h4>🏆 Patentes de Guardião da Água:</h4>
+                <table class="patentes-tabela">
+                    <thead>
+                        <tr>
+                            <th>Acertos</th>
+                            <th>Patente</th>
+                            <th>Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="patente-tabela-Semente">
+                            <td>0-1</td>
+                            <td>**Semente do Saber**</td>
+                            <td>Pronta para absorver e germinar o conhecimento.</td>
+                        </tr>
+                        <tr class="patente-tabela-Riacho">
+                            <td>2-3</td>
+                            <td>**Riacho de Ideias**</td>
+                            <td>Agente de fluxo, leva o conhecimento adiante.</td>
+                        </tr>
+                        <tr class="patente-tabela-Nascente">
+                            <td>4</td>
+                            <td>**Nascente da Mudança**</td>
+                            <td>Fonte de vida, gera ação e impacto local.</td>
+                        </tr>
+                        <tr class="patente-tabela-Oceano">
+                            <td>5</td>
+                            <td>**Oceano de Sabedoria**</td>
+                            <td>Domina o ciclo hídrico, é um Embaixador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <form id="quizForm">
+                    
+                    <div class="pergunta">
+                        <p><strong>1. Qual fenômeno global do Oceano Atlântico influencia diretamente a ocorrência de secas no Semiárido?</strong></p>
+                        <label><input type="radio" name="p1" value="a"> A Corrente do Golfo (Hotspot).</label>
+                        <label><input type="radio" name="p1" value="b" data-resposta="correta"> O posicionamento da Zona de Convergência Intertropical (ZCIT).</label>
+                        <label><input type="radio" name="p1" value="c"> O nível de salinidade próximo à costa africana.</label>
+                    </div>
+
+                    <div class="pergunta">
+                        <p><strong>2. Qual é a principal função dos "Barreiros Trincheira Familiar"?</strong></p>
+                        <label><input type="radio" name="p2" value="a"> Armazenar água para irrigação de grandes áreas.</label>
+                        <label><input type="radio" name="p2" value="b" data-resposta="correta"> Captar o escoamento superficial da água da chuva para dessedentação animal e uso produtivo familiar.</label>
+                        <label><input type="radio" name="p2" value="c"> Tratar esgoto doméstico antes de devolvê-lo ao solo.</label>
+                    </div>
+
+                    <div class="pergunta">
+                        <p><strong>3. O que o assoreamento de um rio no Sertão tem a ver com o oceano?</strong></p>
+                        <label><input type="radio" name="p3" value="a"> Nada, pois o sedimento se acumula no caminho.</label>
+                        <label><input type="radio" name="p3" value="b"> Aumenta a biodiversidade marinha.</label>
+                        <label><input type="radio" name="p3" value="c" data-resposta="correta"> O excesso de sedimentos (solo erodido) pode ser levado até a foz, impactando o ecossistema costeiro (recifes e mangues).</label>
+                    </div>
+
+                    <div class="pergunta">
+                        <p><strong>4. No contexto do semiárido, o que significa "convivência" com a seca?</strong></p>
+                        <label><input type="radio" name="p4" value="a"> Esperar a chuva e pedir ajuda externa.</label>
+                        <label><input type="radio" name="p4" value="b" data-resposta="correta"> Adotar tecnologias e práticas que garantam água e produção mesmo nos períodos de estiagem.</label>
+                        <label><input type="radio" name="p4" value="c"> Abandonar a terra em busca de novas regiões úmidas.</label>
+                    </div>
+
+                    <div class="pergunta">
+                        <p><strong>5. A agricultura é o setor que mais consome água no Brasil. Qual técnica ajuda a usar a água de forma mais inteligente?</strong></p>
+                        <label><input type="radio" name="p5" value="a"> Inundar a plantação para garantir que a água chegue às raízes.</label>
+                        <label><input type="radio" name="p5" value="b" data-resposta="correta"> Irrigação por gotejamento ou microaspersão, que leva a água diretamente à planta.</label>
+                        <label><input type="radio" name="p5" value="c"> Usar jatos de alta pressão para economizar tempo.</label>
+                    </div>
+
+                    <div class="quiz-botoes">
+                        <button type="button" id="btnCalcular">Ver Minha Patente!</button>
+                        <button type="button" id="btnReset" class="reset-button">Resetar Quiz</button>
+                    </div>
+                </form>
+
+                <div id="resultadoQuiz" class="patente-resultado Semente">
+                    <p>Patente Atual: **Semente do Saber**</p>
+                    <p>Responda o quiz para descobrir sua patente!</p>
+                </div>
+            </div>
+
+            <hr>
+            
+            <div class="mural-container">
+                <h3>Mural de Dicas e Ações: Inspire-se!</h3>
+                <div id="muralDicas" class="mural-dicas">
+                    </div>
+                <p class="mural-info">Dicas da comunidade rolando. Contribua abaixo!</p>
+            </div>
+
+            <div class="contribuicao-container">
+                <h3>Compartilhe sua Dica e Agregue ao Mural!</h3>
+                <form id="formDica" class="contato-form">
+                    <div class="form-group">
+                        <label for="dica-nome">Seu Nome/Apelido:</label>
+                        <input type="text" id="dica-nome" name="nome" required>
+                    </div>
+                    <div class="form-group-inline">
+                         <div class="form-group">
+                            <label for="dica-idade">Idade:</label>
+                            <input type="number" id="dica-idade" name="idade" min="10" max="100" required>
+                        </div>
+                         <div class="form-group">
+                            <label for="dica-perfil">O que você faz?</label>
+                            <select id="dica-perfil" name="perfil" required>
+                                <option value="">Selecione</option>
+                                <option value="Estudante">Estudante</option>
+                                <option value="Professor">Professor(a)</option>
+                                <option value="Visitante">Visitante</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="dica-mensagem">Sua Dica/Mensagem de Ação Local:</label>
+                        <textarea id="dica-mensagem" name="mensagem" rows="4" required></textarea>
+                    </div>
+                    <button type="submit">Enviar Dica para o Mural</button>
+                    <p id="feedbackEnvio" class="feedback-sucesso" style="display:none;">Obrigado! Sua dica foi adicionada ao mural.</p>
+                </form>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Projeto "Oceano no Sertão" - 4º Ano</p>
+    </footer>
+
+    <script src="./src/script.js"></script>
+</body>
+</html>
